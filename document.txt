@@ -319,6 +319,9 @@ Note:
 4. docs/unit-activity-diagrams.md
    - Updated thesis-style activity flows for Unit, Admin, and BAC workflows.
 
+5. docs/erd.md
+   - ERD documentation: tables, attributes, relationships, and cardinality.
+
 4.2 Controllers
 
 1. app/Http/Controllers/Controller.php
